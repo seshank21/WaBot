@@ -1,0 +1,16 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/css-node_modules_pnpm_reactflow_11_11_4__types_react_18_3_27_react-dom_18_3_1_react_18_3_1_no-7ef1be.css",
+      "static/chunks/app/page.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/css-app_globals_css-node_modules_pnpm_next_14_2_0_react-dom_18_3_1_react_18_3_1_node_modules_-1bacc7.css",
+      "static/chunks/app/layout.js"
+    ]
+  }
+}
